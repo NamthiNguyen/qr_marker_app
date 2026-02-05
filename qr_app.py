@@ -26,14 +26,14 @@ def qr_rendering():
 
     messagebox.showinfo("Success", f"QR Code saved as {filename}.png")
 
-
+#creating the application
 app = tk.Tk()
 app.title("QR Maker")
 app.geometry("400x300")
 
 tk.Label(app, text="URL or Text").pack()
-url_entry = tk.Entry(app)
-url_entry.pack()
+url_entry = tk.Entry(app) #making the widget for entry
+url_entry.pack() # placeing it to the screen 
 
 tk.Label(app, text="Tip %").pack()
 filename_entry = tk.Entry(app)
